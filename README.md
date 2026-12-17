@@ -1,6 +1,6 @@
 I'm a student now.
 
-My present interests are **Video Understanding** based on VLM/MLLM and **Post-training** methods.
+My present interests are **Video Understanding** based on VLM/MLLM.
 
 ## Contact
 
